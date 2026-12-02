@@ -1,6 +1,6 @@
 import { playwright } from '@vitest/browser-playwright'
 import { defineConfig } from 'vitest/config'
-import tldrPlugin from './src'
+import tldrPlugin from './src/index.ts'
 
 export default defineConfig({
 	plugins: [tldrPlugin({ verbose: true })],

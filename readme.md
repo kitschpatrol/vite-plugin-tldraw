@@ -226,7 +226,7 @@ Behind the scenes, the plugin calls [@kitschpatrol/tldraw-cli](https://github.co
 
 Because [`tldraw-cli`](https://github.com/kitschpatrol/tldraw-cli) relies on the browser automation tool [Puppeteer](https://pptr.dev) for its output, conversion can be a bit slow (on the order of a second or two), so by default generated image assets are cached to expedite subsequent builds.
 
-The tldraw project evolves very quickly. This plugin is somewhat brittle because tldraw\.com, the tldraw library, the `.tldr` file format, and my underlying cli export tool must all be in harmonious alignment for exports to work.
+The tldraw project evolves very quickly. This plugin is somewhat brittle because tldraw.com, the tldraw library, the `.tldr` file format, and my underlying cli export tool must all be in harmonious alignment for exports to work.
 
 During development, images are served from the cache, and when Vite builds for production the image files are bundled into the output with a hashed filename to simplify cache busting.
 
@@ -263,7 +263,7 @@ Some links and issues from development are retained for my own reference below:
 ## Development dependencies
 
 - [Node.js](https://nodejs.org/) ^24.16.0 || >=26.3.0
-- [pnpm](https://pnpm.io/) 12.23.0
+- [pnpm](https://pnpm.io/) 12.25.1
 
 <!-- /development-dependencies -->
 
@@ -277,9 +277,9 @@ Some links and issues from development are retained for my own reference below:
 
 [Issues](https://github.com/kitschpatrol/vite-plugin-tldraw/issues) are welcome and appreciated.
 
-Please open an issue to discuss changes before submitting a pull request. Unsolicited PRs (especially AI-generated ones) are unlikely to be merged.
+Please open an issue to discuss changes before submitting a pull request. Unsolicited PRs are unlikely to be merged.
 
-This repository uses [@kitschpatrol/shared-config](https://github.com/kitschpatrol/shared-config) (via its `ksc` CLI) for linting and formatting, plus [MDAT](https://github.com/kitschpatrol/mdat) for readme placeholder expansion.
+This repository uses [ksc](https://github.com/kitschpatrol/shared-config) to handle linting and formatting with the usual tools, plus [mdat](https://github.com/kitschpatrol/mdat) for readme placeholder expansion, and [chagent](https://github.com/kitschpatrol/chagent) to maintain the [changelog](changelog.md).
 
 ## License
 
