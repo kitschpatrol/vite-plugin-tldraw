@@ -5,6 +5,31 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [6.0.4] - 2026-12-02
+
+### Fixed
+
+- Fix conversion of `.tldr` sketches that use newer shape schemas by updating to `@kitschpatrol/tldraw-cli ^6.1.2`, which bundles tldraw 5.6.2.
+
+### Security
+
+- Require `@kitschpatrol/tldraw-cli ^6.1.2` to pick up fixes for two `@hono/node-server` advisories (GHSA-jpvv-r467-5p4w and GHSA-qv5m-9pm6-hqp3).
+
+### Documentation
+
+- Update the README to list pnpm 12.25.1 for development, simplify pull request guidance, and link to the changelog maintained by `chagent`.
+
+### Maintenance
+
+- Update runtime requirements to `@sindresorhus/slugify ^4.0.1` for cache filenames and `image-size ^2.3.0` for image dimensions.
+- Add a changelog covering past releases, run `chagent ^0.9.0` from `pnpm release`, and refresh the GitHub release actions.
+- Update pnpm to 12.25.1 and refresh development dependencies including shared-config, Vite, Vitest, Playwright, and tsdown. Remove ESLint, CSpell, and Knip overrides now covered by shared-config.
+- Approve pnpm linking for tsdown’s bundled agent skill, remove the unused `unrs-resolver` build approval, and refresh dependency release-age exemptions.
+- Refresh the GitHub Actions used for pnpm setup, repository metadata sync, and automated dependency pull requests.
+- Use an explicit plugin import in the Vitest config for compatibility with Vite’s native config loader.
+
 ## [6.0.3] - 2026-11-02
 
 ### Maintenance
@@ -308,7 +333,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- Restore conversion compatibility with newer tldraw\.com `.tldr` files through `@kitschpatrol/tldraw-cli ^4.5.2`.
+- Restore conversion compatibility with newer tldraw.com `.tldr` files through `@kitschpatrol/tldraw-cli ^4.5.2`.
 
 ### Maintenance
 
@@ -478,3 +503,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [6.0.1]: https://github.com/kitschpatrol/vite-plugin-tldraw/compare/v6.0.0...v6.0.1
 [6.0.2]: https://github.com/kitschpatrol/vite-plugin-tldraw/compare/v6.0.1...v6.0.2
 [6.0.3]: https://github.com/kitschpatrol/vite-plugin-tldraw/compare/v6.0.2...v6.0.3
+[6.0.4]: https://github.com/kitschpatrol/vite-plugin-tldraw/compare/v6.0.3...v6.0.4
